@@ -1,0 +1,87 @@
+.sidebar {
+  width: 204px;
+  min-width: 204px;
+  background: var(--color-surface);
+  border-right: 0.5px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sidebar-logo {
+  padding: 18px 20px 14px;
+  border-bottom: 0.5px solid var(--color-border);
+}
+
+.logo-mark { display: flex; align-items: center; gap: 10px; }
+
+.logo-icon {
+  width: 30px; height: 30px;
+  background: var(--color-primary);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.logo-icon span { color: #fff; font-size: 14px; font-weight: 700; }
+
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 15px; font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.logo-sub {
+  font-size: 10px; color: var(--color-text-muted);
+  letter-spacing: 0.5px; text-transform: uppercase;
+  margin-top: 1px;
+}
+
+.nav-section { padding: 14px 12px 4px; }
+
+.nav-section--bottom { margin-top: auto; }
+
+.nav-label {
+  font-size: 10px; color: var(--color-text-muted);
+  text-transform: uppercase; letter-spacing: 0.8px;
+  padding: 0 8px; margin-bottom: 6px;
+}
+
+.nav-item {
+  display: flex; align-items: center; gap: 9px;
+  padding: 8px 10px; border-radius: var(--radius-md);
+  cursor: pointer; color: var(--color-text-secondary);
+  font-size: 12.5px; transition: background 0.15s, color 0.15s;
+}
+
+.nav-item:hover { background: var(--color-surface-secondary); color: var(--color-text-primary); }
+.nav-item.active { background: var(--color-primary-light); color: var(--color-primary); font-weight: 500; }
+.nav-item i { font-size: 16px; }
+
+.nav-badge {
+  margin-left: auto;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 10px; padding: 1px 6px; font-weight: 500;
+}
+
+.nav-badge.warn { background: var(--color-warning); }
+
+.sidebar-upgrade { padding: 14px 12px; border-top: 0.5px solid var(--color-border); }
+
+.upgrade-card {
+  background: linear-gradient(135deg, #1849D6 0%, #5B8DEF 100%);
+  border-radius: var(--radius-md);
+  padding: 14px; color: #fff;
+}
+
+.upgrade-card strong { font-size: 13px; font-weight: 600; display: block; }
+.upgrade-card p { font-size: 11px; opacity: 0.85; margin-top: 4px; line-height: 1.4; }
+
+.upgrade-btn {
+  margin-top: 10px;
+  background: #fff; color: var(--color-primary);
+  border: none; border-radius: 6px;
+  padding: 6px 12px; font-size: 11px; font-weight: 600;
+  width: 100%; cursor: pointer;
+}

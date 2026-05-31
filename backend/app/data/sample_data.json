@@ -1,0 +1,119 @@
+{
+  "period": "May 1–15, 2026",
+  "kpis": {
+    "gross_billing": 84500,
+    "expected_receipts_30d": 52200,
+    "expected_receipts_45d": 60300,
+    "expected_receipts_60d": 68100,
+    "payroll_due_amount": 61300,
+    "payroll_due_date": "Jun 1, 2026",
+    "bank_balance": 48750,
+    "shortfall": -12550
+  },
+  "receivables": [
+    {
+      "id": "INV-001",
+      "client": "TechCorp",
+      "type": "VMS Weekly",
+      "invoice_date": "2026-04-29",
+      "payment_term": "NET45",
+      "expected_date": "2026-06-14",
+      "amount": 18400,
+      "status": "on_track"
+    },
+    {
+      "id": "INV-002",
+      "client": "Meridian Group",
+      "type": "Prime Monthly",
+      "invoice_date": "2026-04-29",
+      "payment_term": "NET60",
+      "expected_date": "2026-06-28",
+      "amount": 22500,
+      "status": "on_track"
+    },
+    {
+      "id": "INV-003",
+      "client": "Apex Staffing",
+      "type": "VMS Weekly",
+      "invoice_date": "2026-05-02",
+      "payment_term": "NET60",
+      "expected_date": "2026-07-02",
+      "amount": 11300,
+      "status": "on_track"
+    },
+    {
+      "id": "INV-004",
+      "client": "Beacon Health",
+      "type": "Prime Monthly",
+      "invoice_date": "2026-03-31",
+      "payment_term": "NET45",
+      "expected_date": "2026-05-15",
+      "amount": 8100,
+      "status": "overdue"
+    },
+    {
+      "id": "INV-005",
+      "client": "GlobalTech Inc",
+      "type": "VMS Weekly",
+      "invoice_date": "2026-05-09",
+      "payment_term": "NET45",
+      "expected_date": "2026-06-23",
+      "amount": 14200,
+      "status": "on_track"
+    }
+  ],
+  "payables": {
+    "payroll": {
+      "due_date": "2026-06-01",
+      "amount": 61300,
+      "consultants": 4,
+      "period": "May 1–15"
+    },
+    "fixed_expenses_share": 4200,
+    "ap_items": [
+      {"vendor": "Job Board — Indeed", "due_date": "2026-06-08", "amount": 850},
+      {"vendor": "Software Subscriptions", "due_date": "2026-06-10", "amount": 1000}
+    ]
+  },
+  "pl_summary": {
+    "gross_billing": 84500,
+    "payroll_cost": 61300,
+    "fixed_expense_share": 4200,
+    "net_result": 19000,
+    "margin_pct": 22.5,
+    "prior_period_net": 17200
+  },
+  "receivables_timeline": [
+    {"date": "May 31", "cumulative": 0},
+    {"date": "Jun 7",  "cumulative": 18400},
+    {"date": "Jun 14", "cumulative": 18400},
+    {"date": "Jun 21", "cumulative": 40900},
+    {"date": "Jun 28", "cumulative": 63400},
+    {"date": "Jul 5",  "cumulative": 74700}
+  ],
+  "personal": {
+    "income": [
+      {"source": "Owner Draw / Salary", "amount": 9500},
+      {"source": "Rental Income", "amount": 2100},
+      {"source": "Other Income", "amount": 450}
+    ],
+    "fixed_expenses": [
+      {"category": "Mortgage", "amount": 3200},
+      {"category": "Auto Loans", "amount": 980},
+      {"category": "Health Insurance", "amount": 740},
+      {"category": "Utilities & Subscriptions", "amount": 520},
+      {"category": "Education / Tuition", "amount": 650}
+    ],
+    "discretionary": [
+      {"category": "Dining & Entertainment", "amount": 840},
+      {"category": "Travel", "amount": 620},
+      {"category": "Miscellaneous", "amount": 310}
+    ],
+    "bridge_analysis": {
+      "personal_net": 4190,
+      "business_shortfall": 12550,
+      "remaining_gap": 8360,
+      "coverage_pct": 33
+    }
+  }
+}
